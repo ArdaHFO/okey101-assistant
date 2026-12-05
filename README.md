@@ -12,6 +12,10 @@ Okey 101 Assistant reads the tiles on your Android screen and shows a suggested 
 
 The app uses screen capture, a floating panel and a local Okey 101 engine. You make the moves yourself. The interface is in Turkish, and the current source version is **1.1.11** for **Android 8.0 or later**. No API key is needed for local tile reading and move suggestions.
 
+**Download the current APK:** [Okey101Asistan-1.1.11.apk](https://github.com/ArdaHFO/okey101-assistant/releases/download/v1.1.11/Okey101Asistan-1.1.11.apk) · [Release notes](https://github.com/ArdaHFO/okey101-assistant/releases/tag/v1.1.11)
+
+This APK is signed with an Android debug certificate and is intended for testing. To update an existing installation, its signing certificate must match.
+
 ## Preview
 
 <p align="center">

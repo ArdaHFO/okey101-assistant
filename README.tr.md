@@ -12,6 +12,10 @@ Okey 101 Asistan, Android ekranındaki taşları okuyup oyun üzerinde hamle ön
 
 Uygulama ekran yakalama, yüzen panel ve cihazda çalışan bir Okey 101 motoru kullanır. Hamleleri sen yaparsın. Arayüz Türkçedir. Güncel kaynak sürümü **1.1.11**, gereken en düşük Android sürümü **8.0**'dır. Yerel taş okuma ve hamle önerileri için API anahtarı gerekmez.
 
+**Güncel APK'yı indir:** [Okey101Asistan-1.1.11.apk](https://github.com/ArdaHFO/okey101-assistant/releases/download/v1.1.11/Okey101Asistan-1.1.11.apk) · [Sürüm notları](https://github.com/ArdaHFO/okey101-assistant/releases/tag/v1.1.11)
+
+Bu APK Android debug sertifikasıyla imzalıdır ve deneme amaçlıdır. Mevcut kurulumu güncellemek için imza sertifikasının eşleşmesi gerekir.
+
 ## Önizleme
 
 <p align="center">
