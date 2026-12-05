@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Okey 101 Asistan</string>
+
+    <!-- MainActivity -->
+    <string name="intro_title">Okey 101 Ekran Asistanı</string>
+    <string name="intro_body">Ekranınızı izler, taşlarınızı okur ve en iyi hamleleri önerir: el dizilimi, 101 açılışı, atılacak taş ve çöp/dağ seçimi. Temel analiz tamamen telefonunuzda ve çevrimdışı çalışır; AI özellikleri (strateji, bölge bulma, ikinci görüş) için internet ve API anahtarı gerekir.</string>
+    <string name="btn_grant_overlay">Üstte gösterme izni ver</string>
+    <string name="btn_start">İzlemeyi başlat</string>
+    <string name="btn_stop">Durdur</string>
+    <string name="status_idle">Hazır değil</string>
+    <string name="status_running">Çalışıyor</string>
+    <string name="overlay_permission_needed">Önerileri oyun üstünde gösterebilmek için \"Diğer uygulamaların üstünde gösterme\" izni gerekli.</string>
+    <string name="notification_channel_name">Ekran izleme servisi</string>
+    <string name="notif_title">Okey 101 Asistan çalışıyor</string>
+    <string name="notif_text">Ekran analiz ediliyor</string>
+
+    <!-- Overlay -->
+    <string name="ov_analyze_now">Şimdi analiz et</string>
+    <string name="ov_auto_watch">Otomatik izle</string>
+    <string name="ov_calibrate">Kalibre et</string>
+    <string name="ov_hide">Gizle</string>
+    <string name="ov_close_panel">Kapat</string>
+    <string name="ov_stop_service">Servisi durdur</string>
+    <string name="ov_no_profile">Profil yok. Oyun ekranında \"Kalibre et\" ile başlayın.</string>
+    <string name="ov_wait_calibration">Önce kalibrasyon gerekli: oyunu açın, elinizi görün, sonra \"Kalibre et\"e basın.</string>
+
+    <!-- Calibration -->
+    <string name="cal_title">Kalibrasyon</string>
+    <string name="cal_step_region">Taşlarınızın bulunduğu şeridi sürükleyerek seçin (alttaki el bölgesi).</string>
+    <string name="cal_step_indicator">Gösterge taşını (dağdaki açık taş) tek taşlık kutu ile seçin.</string>
+    <string name="cal_step_discard">Çöpün üst taşını çevreleyen kutu seçin.</string>
+    <string name="cal_detect_tiles">Taşları algıla</string>
+    <string name="cal_next">İleri</string>
+    <string name="cal_back">Geri</string>
+    <string name="cal_save">Profili kaydet</string>
+    <string name="cal_redo">Kutuyu yeniden çiz</string>
+    <string name="cal_tap_wrong">Yanlış okunan taşa dokunup düzeltin, sonra kaydedin.</string>
+    <string name="cal_no_tiles">Bu bölgede taş algılanamadı. Bölgeyi kontrol edip tekrar deneyin.</string>
+    <string name="cal_profile_name">Profil adı</string>
+    <string name="btn_calibration">Oyun kurulumu</string>
+    <string name="btn_calibration_ready">Kuruluma devam et</string>
+    <string name="btn_profiles">Oyun profilleri ve kurallar</string>
+    <string name="btn_ai_settings">AI ayarları (strateji + doğrulama)</string>
+    <string name="flow_hint">İzlemeyi başlat ve oyuna dön. 101 düğmesi hamle panelini açar. İlk kullanımda Oyun kurulumu’nu tamamla.\n\nTaş çekmeden sıranı algılamak için sıra sendeyken alınmış bir karede Sıra işareti’ni seç.</string>
+    <string name="risk_note">⚠ Online oyunlarda asistan kullanımı hesap yasağı riski taşır. Temel analiz cihazda ve çevrimdışıdır. AI açıksa el/gösterge/çöp görüntüleri ve oyun durumu AI sağlayıcısına gönderilir.</string>
+</resources>

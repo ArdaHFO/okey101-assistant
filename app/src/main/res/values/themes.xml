@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Okey101" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/feltGreen</item>
+        <item name="colorOnPrimary">@color/tileCream</item>
+        <item name="colorSecondary">@color/accentGold</item>
+        <item name="android:statusBarColor">@color/feltDark</item>
+    </style>
+
+    <style name="Theme.Okey101.Calibration" parent="Theme.Okey101">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>

@@ -1,0 +1,37 @@
+# Android and Gradle output
+.gradle/
+.kotlin/
+**/build/
+.externalNativeBuild/
+.cxx/
+captures/
+*.apk
+*.apk.idsig
+*.aab
+*.apks
+
+# Local SDK, editor and OS files
+local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Signing and local credentials
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+signing.properties
+key.properties
+secrets.properties
+.env
+.env.*
+!.env.example
+
+# Local captures, reports and runtime data
+outputs/
+test-artifacts/
+*.log
+*.hprof

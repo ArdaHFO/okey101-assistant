@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="feltGreen">#1B5E20</color>
+    <color name="feltDark">#0D3B11</color>
+    <color name="tileCream">#FFF3D9</color>
+    <color name="accentGold">#FFD54F</color>
+    <color name="markerRed">#E53935</color>
+    <color name="markerGreen">#43A047</color>
+    <color name="panelBg">#EE10261B</color>
+    <color name="ic_launcher_background">#1B5E20</color>
+</resources>
